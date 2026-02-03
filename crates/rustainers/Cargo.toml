@@ -5,7 +5,7 @@ edition = "2021"
 
 [dependencies]
 bollard = "0.18.1"
-bytes = "1.10.0"
+bytes = "1.11.1"
 futures-util = "0.3.31"
 rand = "0.8"
 tar = "0.4.43"
